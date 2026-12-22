@@ -11,12 +11,12 @@
 <meta property="og:url" content="https://innov8-workflows.github.io/AJ-Nehlig-Demo/">
 <meta property="og:title" content="AJ Nehlig | Painters and Decorators in Bournemouth">
 <meta property="og:description" content="Interior and exterior painting and decorating for homes, businesses and residential blocks across Bournemouth, Christchurch and Poole. Free quotes.">
-<meta property="og:image" content="https://innov8-workflows.github.io/AJ-Nehlig-Demo/og-home.jpg">
+<meta property="og:image" content="https://innov8-workflows.github.io/AJ-Nehlig-Demo/og-home-nehlig.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="AJ Nehlig, painters and decorators in Bournemouth">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://innov8-workflows.github.io/AJ-Nehlig-Demo/og-home.jpg">
+<meta name="twitter:image" content="https://innov8-workflows.github.io/AJ-Nehlig-Demo/og-home-nehlig.jpg">
 <meta name="theme-color" content="#102850">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="/AJ-Nehlig-Demo/assets/home/favicon.png">
@@ -537,6 +537,57 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .brand .logo-img{width:128px;height:38px}
 }
 
+@media(max-width:600px){
+
+  .call-pill .num,.call-pill{white-space:nowrap}
+
+  .hero{height:auto;min-height:0}
+  .hero-content{height:auto;padding:34px 0 40px}
+  .hero-logo{width:min(var(--hero-logo-w,620px),66vw)}
+  .hero-award,.hero-badge{margin-bottom:14px}
+  .hero-tag{font-size:1.06rem;margin-top:14px;letter-spacing:.03em}
+  .hero p.sub{font-size:.97rem;line-height:1.55;margin:10px auto 22px}
+  .hero-actions,.final-actions{flex-direction:column;align-items:center;gap:10px}
+  .hero-actions .btn,.final-actions .btn{width:100%;max-width:330px;justify-content:center;padding:13px 20px}
+
+  .trust-row{grid-template-columns:1fr 1fr;gap:14px 12px;padding:18px 22px}
+  .trust-item{gap:9px}
+  .trust-item:has(> b){column-gap:9px}
+  .trust-item svg{width:20px;height:20px}
+  .trust-item .t-main,.trust-item > b{font-size:.84rem;line-height:1.2}
+  .trust-item .t-sub,.trust-item > span{display:none}
+
+  .pad,.sec{padding:50px 0}
+  .h-sec,.title{font-size:1.7rem}
+  .lead,.lede{font-size:.98rem}
+  .ba-cases{gap:40px;margin-top:36px}
+  .case-body h3{font-size:1.35rem}
+  .final-cta .wrap{padding:60px 22px}
+  .final-cta h2{font-size:1.8rem}
+  .final-cta p{font-size:1rem;margin-bottom:24px}
+
+  .foot-grid{grid-template-columns:1fr 1fr;gap:28px 18px;padding-bottom:30px}
+  .foot-grid > .foot-brand,.foot-grid > div:last-child{grid-column:1/-1}
+  .foot-links{gap:8px}
+  .foot-links a,.foot-links li{font-size:.88rem}
+  footer h4{margin-bottom:12px}
+  footer{padding-top:44px}
+
+  .svc-photo{position:relative}
+  .svc-go::after{content:"";position:absolute;inset:0;z-index:3}
+  .rev-dots{gap:2px}
+  .rev-dots button{box-sizing:content-box;padding:8px;background-clip:content-box}
+  .rev-dots button.active{background-clip:content-box}
+  .foot-bottom a.credit{display:inline-block;padding:6px 0}
+  .case-badge,.ba-tag{font-size:.74rem}
+
+  .wa-float{right:14px;bottom:14px}
+  .wa-float svg{width:26px;height:26px;margin:12px}
+}
+@media(max-width:380px){.call-pill{padding:9px 11px;gap:7px}.call-pill .num{font-size:.8rem}.brand .logo-img{width:112px}}
+
+@media(max-width:600px){.rev-arrow{flex:none}.rev-more{min-height:32px;padding:6px 4px 6px 0}}
+
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease var(--rv-d,0s),transform .8s cubic-bezier(.22,1,.36,1) var(--rv-d,0s)}
 .rv.in{opacity:1;transform:none}
 .rv.rv-pre{transition:none!important}
@@ -550,7 +601,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   .map-base::after{animation:mapPulse 2.4s ease-out infinite!important}
 }
 </style>
-<style>.nav-links a{white-space:nowrap}@media(max-width:1140px){.nav-links{display:none}.nav-cta .call-pill small{display:none}.burger{display:block}}.mobile-menu{overflow-y:auto;overscroll-behavior:contain}.area-right{isolation:isolate}a.chip{text-decoration:none}.call-pill .num{white-space:nowrap}.call-pill svg{flex:0 0 auto}.mobile-menu a.btn{color:var(--on-brand)}.nav-drop{position:relative;display:flex;align-items:center;height:100%}.nav-drop>a{display:inline-flex;align-items:center;gap:5px}.nav-drop>a svg{width:14px;height:14px;transition:transform .2s}.nav-sub{position:absolute;top:calc(100% + 12px);left:-16px;min-width:240px;display:flex;flex-direction:column;gap:2px;padding:8px;background:var(--ink-2);border:1px solid rgba(255,255,255,.12);border-radius:12px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .43s;z-index:70}.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-11px;height:11px}.nav-links .nav-sub a{padding:11px 14px;border-radius:8px}.nav-links .nav-sub a:hover{background:rgba(255,255,255,.07);color:#fff}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{opacity:1;visibility:visible;transform:none;transition-delay:0s}.nav-drop:hover>a svg,.nav-drop:focus-within>a svg{transform:rotate(180deg)}@media(prefers-reduced-motion:reduce){.nav-sub{transform:none!important;transition:opacity 0s linear .25s,visibility 0s linear .25s!important}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{transition-delay:0s!important}}.mm-sub{font-size:1rem;color:var(--on-ink-2);padding:10px 0 12px 18px;text-transform:none;letter-spacing:.02em}@media(max-width:400px){.nav-inner{gap:10px}.nav-cta{gap:6px}.call-pill{padding:10px 11px;gap:7px}.burger{padding:4px}}@media(max-width:370px){.nav-inner{padding-left:12px;padding-right:12px}.brand .logo-img{width:112px;height:34px}.call-pill{padding:9px 9px;gap:6px}}.foot-accred .fa-item{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:14.5px}.foot-accred .fa-item:hover .fa-name{text-decoration:underline;text-underline-offset:3px}</style>
+<style>.nav-links a{white-space:nowrap}@media(max-width:1140px){.nav-links{display:none}.nav-cta .call-pill small{display:none}.burger{display:block}}.mobile-menu{overflow-y:auto;overscroll-behavior:contain}.area-right{isolation:isolate}a.chip{text-decoration:none}.call-pill .num{white-space:nowrap}.call-pill svg{flex:0 0 auto}.mobile-menu a.btn{color:var(--on-brand)}.nav-drop{position:relative;display:flex;align-items:center;height:100%}.nav-drop>a{display:inline-flex;align-items:center;gap:5px}.nav-drop>a svg{width:14px;height:14px;transition:transform .2s}.nav-sub{position:absolute;top:calc(100% + 12px);left:-16px;min-width:240px;display:flex;flex-direction:column;gap:2px;padding:8px;background:var(--ink-2);border:1px solid rgba(255,255,255,.12);border-radius:12px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease .25s,transform .18s ease .25s,visibility 0s linear .43s;z-index:70}.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-11px;height:11px}.nav-links .nav-sub a{padding:11px 14px;border-radius:8px}.nav-links .nav-sub a:hover{background:rgba(255,255,255,.07);color:#fff}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{opacity:1;visibility:visible;transform:none;transition-delay:0s}.nav-drop:hover>a svg,.nav-drop:focus-within>a svg{transform:rotate(180deg)}@media(prefers-reduced-motion:reduce){.nav-sub{transform:none!important;transition:opacity 0s linear .25s,visibility 0s linear .25s!important}.nav-drop:hover .nav-sub,.nav-drop:focus-within .nav-sub{transition-delay:0s!important}}.mm-sub{font-size:1rem;color:var(--on-ink-2);padding:10px 0 12px 18px;text-transform:none;letter-spacing:.02em}@media(max-width:400px){.nav-inner{gap:10px}.nav-cta{gap:6px}.call-pill{padding:10px 11px;gap:7px}.burger{padding:4px}}@media(max-width:370px){.nav-inner{padding-left:12px;padding-right:12px}.brand .logo-img{width:112px;height:34px}.call-pill{padding:9px 9px;gap:6px}}.burger{min-width:44px;min-height:44px}@media(max-width:600px){.crumbs a{display:inline-block;padding:4px 0}.aa-more{display:inline-block;padding:8px 0}.leaflet-control-attribution{font-size:11.5px!important}.leaflet-control-attribution a{display:inline-block;padding:6px 0}}.foot-accred .fa-item{display:inline-flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:14.5px}.foot-accred .fa-item:hover .fa-name{text-decoration:underline;text-underline-offset:3px}</style>
 <link rel="canonical" href="https://innov8-workflows.github.io/AJ-Nehlig-Demo/">
 <meta name="robots" content="noindex, nofollow">
 <script type="application/ld+json" data-home-schema>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#website","url":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/","name":"A.J. Nehlig and Co. Ltd","publisher":{"@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#business"}},{"@type":"HousePainter","@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#business","name":"AJ Nehlig","url":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/","telephone":"07424849772","email":"tony.nehlig@gmail.com","image":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/assets/home/logo.webp","logo":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/assets/home/logo.webp","foundingDate":"1975","employee":{"@type":"Person","name":"Luke Hardy","jobTitle":"Owner"},"numberOfEmployees":{"@type":"QuantitativeValue","value":4},"address":{"@type":"PostalAddress","addressLocality":"Bournemouth","addressRegion":"Dorset","addressCountry":"GB"},"areaServed":[{"@type":"Place","name":"Bournemouth"},{"@type":"Place","name":"Poole"},{"@type":"Place","name":"Christchurch"},{"@type":"Place","name":"Sandbanks"},{"@type":"Place","name":"Canford Cliffs"},{"@type":"Place","name":"Branksome Park"},{"@type":"Place","name":"Ferndown"},{"@type":"Place","name":"Lymington"},{"@type":"Place","name":"Winchester"},{"@type":"Place","name":"Guildford"},{"@type":"Place","name":"Cobham"}],"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","telephone":"07424849772","email":"tony.nehlig@gmail.com","areaServed":"GB","availableLanguage":"English"}],"sameAs":["https://maps.google.com/?cid=13303164213496052973","https://www.facebook.com/AJNEHLIGCOLTD/","https://www.checkatrade.com/trades/ajnehligandco"]},{"@type":"WebPage","@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#page","url":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/","name":"AJ Nehlig | Painters and Decorators in Bournemouth","description":"Interior and exterior painting and decorating for homes, businesses and residential blocks across Bournemouth, Christchurch and Poole. Free quotes.","isPartOf":{"@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#website"},"about":{"@id":"https://innov8-workflows.github.io/AJ-Nehlig-Demo/#business"}}]}</script>
@@ -609,7 +660,7 @@ footer h4{font-family:var(--display);font-weight:700;color:var(--brand-lt);font-
   <div class="hero-content">
     <div class="wrap">
 
-      <h1 class="hero-title"><span class="hero-logo" style="background-image:var(--a-logo-webp);--hero-logo-ratio:741/777;--hero-logo-w:230px" role="img" aria-label="A.J. Nehlig and Co. Ltd"></span><span class="hero-tag">Painters and Decorators in <em>Bournemouth</em>, Christchurch and Poole</span></h1>
+      <h1 class="hero-title"><span class="hero-logo" style="background-image:var(--a-logo-webp);--hero-logo-ratio:622/586;--hero-logo-w:230px" role="img" aria-label="A.J. Nehlig and Co. Ltd"></span><span class="hero-tag">Painters and Decorators in <em>Bournemouth</em>, Christchurch and Poole</span></h1>
       <p class="sub">Interior and exterior painting and decorating for homes, commercial buildings and residential blocks across the Dorset coast, with property maintenance and carpentry alongside.</p>
       <div class="hero-actions">
         <a class="btn btn-brand" href="#contact">

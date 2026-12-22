@@ -9,6 +9,7 @@
 !media/
 !media/*.mp4
 !og-home.jpg
+!og-home-nehlig.jpg
 # the full build-out (site-buildout, 2026-12-22): generate.js writes it, Pages serves it as is
 !_site/
 !_site/**
