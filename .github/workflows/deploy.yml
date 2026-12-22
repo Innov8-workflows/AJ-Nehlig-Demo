@@ -22,8 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: Stage only the built page
-        run: mkdir _site && cp index.html _site/ && cp -r media _site/ && cp og-home.jpg _site/
+      # _site is the full build (node build.js && node generate.js), committed as built
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

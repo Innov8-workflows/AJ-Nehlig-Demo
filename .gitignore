@@ -1,5 +1,5 @@
-# Whitelist: only the built page and the deploy workflow are published.
-# build.js, site.config.js, _src and the raw client photographs stay local
+# Whitelist: only the built output and the deploy workflow are published.
+# build.js, generate.js, site.config.js, _src, content, _source, *.md and the raw client photographs stay local
 # (the site-security gate flags them as S1 if they are served or public).
 *
 !.gitignore
@@ -9,3 +9,7 @@
 !media/
 !media/*.mp4
 !og-home.jpg
+# the full build-out (site-buildout, 2026-12-22): generate.js writes it, Pages serves it as is
+!_site/
+!_site/**
+_site/**/*.md
